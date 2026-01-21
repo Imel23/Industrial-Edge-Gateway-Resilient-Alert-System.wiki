@@ -5,7 +5,7 @@
 ## 1. Dashboard & Methodology
 We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backlog management, and blocker identification are handled via our GitHub Project Board.
 
-### 🔗 [Link to Live GitHub Project Board](#)
+### 🔗 [Link to Live GitHub Project Board](https://github.com/users/Imel23/projects/1/views/1)
 
 ---
 
