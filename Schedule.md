@@ -22,10 +22,10 @@ The system follows a layered architecture. To ensure stability and prevent "inte
 
 | Issue ID | Task Name | Assignee | Status | Dependencies | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **#101** | **Setup Yocto Build & SDK** | *[Imel23]* | **In Progress** | None | [Issue #101](#) |
-| **#102** | **Device Tree Overlay (DTO)** | *[Imel23]* | **Todo** | #101 | [Issue #102](#) |
-| **#103** | **Dev. LED LKM (Platform Driver)** | *[Imel23]* | **Todo** | #102 | [Issue #103](#) |
-| **#104** | **Setup CI/CD (GitHub Actions)**| *[Imel23]* | **Todo** | None | [Issue #104](#) |
+| **#101** | **Setup Yocto Build & SDK** | *[Imel23]* | **In Progress** | None | [Issue #101](https://github.com/Imel23/Industrial-Edge-Gateway-Resilient-Alert-System/issues/7) |
+| **#102** | **Device Tree Overlay (DTO)** | *[Imel23]* | **Todo** | #101 | [Issue #102](https://github.com/Imel23/Industrial-Edge-Gateway-Resilient-Alert-System/issues/8) |
+| **#103** | **Dev. LED LKM (Platform Driver)** | *[Imel23]* | **Todo** | #102 | [Issue #103](https://github.com/Imel23/Industrial-Edge-Gateway-Resilient-Alert-System/issues/9) |
+| **#104** | **Setup CI/CD (GitHub Actions)**| *[Imel23]* | **Todo** | None | [Issue #104](https://github.com/Imel23/Industrial-Edge-Gateway-Resilient-Alert-System/issues/10) |
 
 ### Sprint 1 Deliverables & Definition of Done (DoD)
 
