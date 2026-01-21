@@ -26,7 +26,7 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **#101** | **Setup Yocto Build Environment** | *[Imel23]* | **In Progress** | None | [Issue #101](#) |
 | **#102** | **Dev. LED LKM (Simple Char Driver)** | *[Imel23]* | **Todo** | Blocked by #101 | [Issue #102](#) |
-| **#103** | **Init. React Dashboard** | *[Imel23]* | **Todo** | None | [Issue #103](#) |
+| **#103** | **Init. React Dashboard** | *[Imel23]* | **Done** | None | [Issue #103](#) |
 | **#104** | **Implement Basic MQTT Python Client**| *[Imel23]* | **Todo** | None | [Issue #104](#) |
 
 ### Sprint 1 Deliverables & Definition of Done (DoD)
@@ -44,6 +44,12 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 - [ ] Module loads (`insmod`) without Kernel Panic.
 - [ ] Writing to `/dev/industrial_led` triggers the physical LED.
 - [ ] Module unloads cleanly (`rmmod`).
+
+#### Issue #103: Init. React Dashboard
+**DoD:**
+- [ ] React application scaffolds successfully (`create-react-app` or `vite`).
+- [ ] Application runs locally on port 3000.
+- [ ] Basic "Industrial Gateway" header and empty status cards are visible.
 
 #### Issue #104: Implement Basic MQTT Python Client
 **DoD:**
@@ -69,19 +75,27 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 **DoD:**
 - [ ] Driver registers hardware IRQ on Button GPIO.
 - [ ] Pressing the button triggers immediate kernel log (Top half).
-
-#### Issue #204: Implement Kernel Timers (Blinking Logic)
-**DoD:**
-- [ ] Upgrade LED Driver (#102) to use `hrtimer` or `timer_list`.
-- [ ] Writing a frequency (e.g., "500ms") to sysfs triggers hardware blinking handled by the Kernel.
-- [ ] Blinking persists independently of user-space application status.
+- [ ] Interrupt counter increments correctly in `/proc/interrupts`.
 
 #### Issue #202: C++ System Daemon
 **DoD:**
 - [ ] Daemon compiles via Yocto SDK.
 - [ ] Listens on Unix Domain Socket `/tmp/gateway.sock`.
 - [ ] Multithreaded: 1 thread for IPC, 1 thread for logic.
-- [ ] Systemd service created.
+- [ ] Systemd service created to launch daemon at boot.
+
+#### Issue #203: Python API Gateway (FastAPI)
+**DoD:**
+- [ ] FastAPI server runs on port 8000.
+- [ ] Endpoint `GET /status` returns JSON data fetched from the C++ Daemon.
+- [ ] Endpoint `POST /control` sends commands (e.g., LED ON) to the C++ Daemon via Socket.
+- [ ] Auto-generated Swagger UI docs (`/docs`) are accessible.
+
+#### Issue #204: Implement Kernel Timers (Blinking Logic)
+**DoD:**
+- [ ] Upgrade LED Driver (#102) to use `hrtimer` or `timer_list`.
+- [ ] Writing a frequency (e.g., "500ms") to sysfs triggers hardware blinking handled by the Kernel.
+- [ ] Blinking persists independently of user-space application status.
 
 ---
 
@@ -101,14 +115,23 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 **DoD:**
 - [ ] Driver registers in `/sys/bus/iio/devices/`.
 - [ ] `cat` returns valid temperature/humidity.
+- [ ] Data reading is reliable (checksum validation implemented).
+
+#### Issue #302: Device Tree Overlay (DTO)
+**DoD:**
+- [ ] Custom `.dts` source file created mapping P9.14 (LED), P9.23 (Button), and P8.11 (DHT11).
+- [ ] DTO compiles to `.dtbo` successfully.
+- [ ] Overlay loads via U-Boot or configfs.
+- [ ] `pinmux` status confirms pins are configured correctly (e.g., input vs output/pull-up).
+
+#### Issue #303: MQTT & UI Integration
+**DoD:**
+- [ ] Full end-to-end data flow: Sensor -> IIO -> C++ -> Python -> MQTT -> React.
+- [ ] Visual alert on UI when temperature exceeds threshold.
+- [ ] Latency between button press and UI update is < 1 second.
 
 #### Issue #304: Setup GitHub Actions CI/CD
 **DoD:**
 - [ ] GitHub Action triggers on push to `main`.
 - [ ] Pipeline successfully builds the C++ Daemon.
 - [ ] Pipeline runs unit tests (or QEMU boot test) and reports status.
-
-#### Issue #303: MQTT & UI Integration
-**DoD:**
-- [ ] Full end-to-end data flow: Sensor -> IIO -> C++ -> Python -> MQTT -> React.
-- [ ] Visual alert on UI when temperature exceeds threshold.
