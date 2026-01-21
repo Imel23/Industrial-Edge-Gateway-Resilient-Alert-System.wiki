@@ -26,7 +26,7 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **#101** | **Setup Yocto Build Environment** | *[Imel23]* | **In Progress** | None | [Issue #101](#) |
 | **#102** | **Dev. LED LKM (Simple Char Driver)** | *[Imel23]* | **Todo** | Blocked by #101 | [Issue #102](#) |
-| **#103** | **Init. React Dashboard** | *[Imel23]* | **Done** | None | [Issue #103](#) |
+| **#103** | **Init. React Dashboard** | *[Imel23]* | **Todo** | None | [Issue #103](#) |
 | **#104** | **Implement Basic MQTT Python Client**| *[Imel23]* | **Todo** | None | [Issue #104](#) |
 
 ### Sprint 1 Deliverables & Definition of Done (DoD)
