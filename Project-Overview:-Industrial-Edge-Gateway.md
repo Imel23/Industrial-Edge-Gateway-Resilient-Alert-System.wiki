@@ -1,5 +1,3 @@
-# Project Overview: Industrial Edge Gateway
-
 ## 1. Goals and Motivation
 
 The goal is to build a production-grade Industrial Edge Gateway. The system monitors environmental conditions (Temperature/Humidity) and manages critical visual alerts through dedicated kernel-space logic.
