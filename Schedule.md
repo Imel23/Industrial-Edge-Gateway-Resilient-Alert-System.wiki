@@ -9,17 +9,7 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 
 ---
 
-## 2. Roadmap Overview (3 Sprints)
-
-| Sprint | Primary Focus | Key Objectives |
-| :--- | :--- | :--- |
-| **Sprint 1** | **Infrastructure & Foundations** | Yocto Setup, Simple LED Driver, React Skeleton. |
-| **Sprint 2** | **Core System & Real-Time** | IRQ Driver (Button), C++ Daemon, IPC (Sockets), Python API. |
-| **Sprint 3** | **IIO Integration & Telemetry** | DHT11 Driver (IIO), Device Tree, MQTT, Final Dashboard. |
-
----
-
-## 3. Sprint 1: Infrastructure & Foundations
+## 2. Sprint 1: Infrastructure & Foundations
 **Goal:** Establish a custom Linux image that boots and validate the cross-compilation toolchain.
 
 | Issue ID | Task Name | Assignee | Status | Dependencies | Link |
@@ -48,7 +38,7 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 
 ---
 
-## 4. Sprint 2: Core Logic & Interrupt Handling
+## 3. Sprint 2: Core Logic & Interrupt Handling
 **Goal:** Handle hardware events (Button) and implement the core software architecture (C++/Python).
 
 | Issue ID | Task Name | Assignee | Status | Dependencies | Link |
@@ -74,7 +64,7 @@ We utilize an **Agile Scrum** approach with 10-day sprints. Task tracking, backl
 
 ---
 
-## 5. Sprint 3: IIO Integration & Full Stack
+## 4. Sprint 3: IIO Integration & Full Stack
 **Goal:** Complex sensor integration, Cloud telemetry, and final HMI.
 
 | Issue ID | Task Name | Assignee | Status | Dependencies | Link |
